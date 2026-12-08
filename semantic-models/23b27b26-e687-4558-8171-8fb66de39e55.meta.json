@@ -1,0 +1,19 @@
+{
+  "iri": "38f519a4-ae49-44ea-9811-3e0c4ae9c9e7",
+  "projectIri": "23b27b26-e687-4558-8171-8fb66de39e55",
+  "types": [
+    "http://dataspecer.com/resources/local/semantic-model"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "abc"
+    },
+    "description": {
+      "en": "Semantic model for the vocabulary"
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

@@ -1,0 +1,19 @@
+{
+  "iri": "890b66ea-668f-4e78-85f9-b080c4caaaf3",
+  "projectIri": "aaeb800f-425e-4df0-8ed0-771fed586a66",
+  "types": [
+    "http://dataspecer.com/resources/local/visual-model"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "Main view"
+    },
+    "description": {
+      "en": "View model for the vocabulary"
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}
